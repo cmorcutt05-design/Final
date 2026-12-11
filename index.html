@@ -3,182 +3,246 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Priorities for a Successful Digital Environment</title>
+    <title>Building a Successful Digital Environment</title>
+
     <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 </head>
 <body>
 
+<nav>
+    <div class="logo">Digital Environment</div>
+
+    <ul>
+        <li><a href="#about">Overview</a></li>
+        <li><a href="#podcast">Podcast</a></li>
+        <li><a href="#priorities">Priorities</a></li>
+        <li><a href="#timeline">Lifecycle</a></li>
+        <li><a href="#sources">Sources</a></li>
+    </ul>
+</nav>
+
 <header class="hero">
-    <div class="hero-content">
+    <div class="hero-text">
         <h1>Building a Successful Digital Environment</h1>
+
         <p>
-            A reflection on the priorities that should guide the entire
-            digital project life cycle.
+            Exploring the priorities that should guide the entire
+            project life cycle, from planning and design to deployment
+            and continuous improvement.
         </p>
+
+        <a href="#podcast" class="btn">
+            Listen to the Podcast
+        </a>
     </div>
 </header>
 
-<section class="podcast">
-    <h2>Special Podcast Episode</h2>
+<section id="about">
+
+    <h2>Project Overview</h2>
 
     <p>
-        Listen to my reflection on the project life cycle and the priorities
-        I would advocate for when developing a successful digital environment.
+        During a digital project, leaders must constantly balance
+        technical requirements, user needs, organizational goals,
+        and ethical responsibilities. This website presents the four
+        key areas I would prioritize when developing a successful
+        digital environment and explains why each area matters.
     </p>
 
-    <audio controls>
-        <source src="Podcast5.1.mp3" type="audio/mpeg">
-        Your browser does not support the audio element.
-    </audio>
+</section>
+
+<section id="podcast">
+
+    <h2>Special Podcast Episode</h2>
+
+    <div class="audio-card">
+
+        <p>
+            Listen to my discussion about project priorities,
+            advocacy decisions, and the importance of systems design,
+            information architecture, UX design, and security.
+        </p>
+
+        <audio controls>
+            <source src="Podcast5.1.mp3" type="audio/mpeg">
+            Your browser does not support audio playback.
+        </audio>
+
+    </div>
+
 </section>
 
 <section class="infographic-section">
-    <h2>Project Priorities Infographic</h2>
+
+    <h2>Priority System Map</h2>
 
     <img
         src="infographic.png"
-        alt="Infographic showing the four priorities for a successful digital environment"
+        alt="Successful Digital Environment Infographic"
         class="infographic">
+
 </section>
 
-<section class="overview">
-    <h2>Why These Priorities Matter</h2>
+<section id="priorities">
 
-    <p>
-        Successful digital environments require thoughtful decisions that
-        balance technical performance, user needs, security, and long-term
-        sustainability. These four areas work together throughout every
-        stage of the project life cycle.
-    </p>
+    <h2>My Key Priorities</h2>
+
+    <div class="card-container">
+
+        <div class="card pink">
+            <h3>Systems Design, Engineering & Organization</h3>
+
+            <ul>
+                <li>Scalable architecture</li>
+                <li>DevOps practices</li>
+                <li>Reliability engineering</li>
+                <li>Automation & monitoring</li>
+            </ul>
+
+            <p>
+                Strong architecture creates the foundation that allows
+                organizations to grow without constantly rebuilding systems.
+            </p>
+        </div>
+
+        <div class="card purple">
+            <h3>Content & Information Architecture</h3>
+
+            <ul>
+                <li>Logical organization</li>
+                <li>Clear navigation</li>
+                <li>Consistent labeling</li>
+                <li>Search functionality</li>
+            </ul>
+
+            <p>
+                Information should be easy to locate, understand,
+                and use effectively.
+            </p>
+        </div>
+
+        <div class="card purple">
+            <h3>UX & Visual Design</h3>
+
+            <ul>
+                <li>User-centered design</li>
+                <li>Accessibility</li>
+                <li>Responsive interfaces</li>
+                <li>Usability testing</li>
+            </ul>
+
+            <p>
+                A successful product should work for every user
+                regardless of device or ability.
+            </p>
+        </div>
+
+        <div class="card pink">
+            <h3>Security & Ethics</h3>
+
+            <ul>
+                <li>Data protection</li>
+                <li>Privacy</li>
+                <li>Access control</li>
+                <li>Risk management</li>
+            </ul>
+
+            <p>
+                Trust is impossible without security, transparency,
+                and ethical use of information.
+            </p>
+        </div>
+
+    </div>
+
 </section>
 
-<section class="cards">
+<section id="timeline">
 
-    <div class="card">
-        <h3>Systems Design, Engineering, & Organization</h3>
+    <h2>Project Life Cycle</h2>
 
-        <ul>
-            <li>Scalable architecture</li>
-            <li>DevOps automation</li>
-            <li>Continuous monitoring</li>
-            <li>Reliability engineering</li>
-        </ul>
+    <div class="timeline">
 
-        <p>
-            This is the foundation of every digital environment.
-            A scalable and reliable architecture enables growth,
-            reduces costs, and supports future improvements.
-        </p>
-    </div>
+        <div class="step">
+            <span>1</span>
+            <h3>Planning</h3>
+            <p>Goals, users, requirements, security risks.</p>
+        </div>
 
-    <div class="card">
-        <h3>Content & Information Architecture</h3>
+        <div class="step">
+            <span>2</span>
+            <h3>Design</h3>
+            <p>Architecture, prototypes, accessibility.</p>
+        </div>
 
-        <ul>
-            <li>Clear navigation</li>
-            <li>Structured information</li>
-            <li>Consistent labeling</li>
-            <li>Improved searchability</li>
-        </ul>
+        <div class="step">
+            <span>3</span>
+            <h3>Development</h3>
+            <p>Implementation, automation, testing.</p>
+        </div>
 
-        <p>
-            Information should be easy to find and understand.
-            Good organization reduces user frustration and improves
-            efficiency.
-        </p>
-    </div>
+        <div class="step">
+            <span>4</span>
+            <h3>Testing</h3>
+            <p>Usability, performance, security validation.</p>
+        </div>
 
-    <div class="card">
-        <h3>UX & Visual Design</h3>
+        <div class="step">
+            <span>5</span>
+            <h3>Deployment</h3>
+            <p>Launch and monitor production systems.</p>
+        </div>
 
-        <ul>
-            <li>User-centered design</li>
-            <li>Accessibility</li>
-            <li>Responsive layouts</li>
-            <li>Usability testing</li>
-        </ul>
+        <div class="step">
+            <span>6</span>
+            <h3>Continuous Improvement</h3>
+            <p>Feedback, monitoring, enhancement.</p>
+        </div>
 
-        <p>
-            A digital environment should work for all users regardless
-            of device or ability. Accessibility and usability should be
-            considered from the start.
-        </p>
-    </div>
-
-    <div class="card">
-        <h3>Security & Ethics</h3>
-
-        <ul>
-            <li>Data protection</li>
-            <li>Risk management</li>
-            <li>Privacy</li>
-            <li>Access control</li>
-        </ul>
-
-        <p>
-            Security cannot be an afterthought. Organizations must
-            protect user information while maintaining transparency and
-            ethical practices.
-        </p>
     </div>
 
 </section>
 
 <section class="reflection">
 
-    <h2>My Reflection</h2>
+    <h2>Personal Reflection</h2>
 
     <p>
-        If I were leading a project, I would prioritize building a
-        strong technical foundation first while integrating security
-        throughout development. However, technology alone does not
-        determine success. Users must be able to easily navigate,
-        understand, and interact with the system. By combining strong
-        engineering practices, clear information architecture,
-        accessible user experiences, and proactive security measures,
-        organizations can create digital environments that remain
-        effective and sustainable over time.
+        While all four areas are critical, I would advocate first for
+        systems design and security because weak foundations create
+        problems that become costly later. At the same time,
+        organizations must focus on user-centered design and
+        information architecture because technology only succeeds
+        when people can effectively use it. Combining these priorities
+        creates digital environments that are reliable, secure,
+        accessible, and sustainable.
     </p>
 
 </section>
 
-<section class="sources">
-    <h2>References (APA 7th Edition)</h2>
+<section id="sources">
+
+    <h2>References</h2>
 
     <ol>
-        <li>
-            Amazon Web Services. (n.d.). <em>AWS Well-Architected Framework</em>.
-            https://docs.aws.amazon.com/wellarchitected/latest/framework/
-        </li>
+        <li>Amazon Web Services. (n.d.). <em>AWS Well-Architected Framework.</em></li>
 
-        <li>
-            Cybersecurity and Infrastructure Security Agency. (n.d.).
-            <em>Risk management</em>.
-            https://www.cisa.gov/topics/risk-management
-        </li>
+        <li>Cybersecurity and Infrastructure Security Agency. (n.d.). <em>Risk Management.</em></li>
 
-        <li>
-            IBM. (n.d.).
-            <em>What are the phases of the DevOps lifecycle?</em>
-            https://www.ibm.com/think/topics/devops-lifecycle
-        </li>
+        <li>IBM. (n.d.). <em>What are the phases of the DevOps lifecycle?</em></li>
 
-        <li>
-            National Institute of Standards and Technology. (n.d.).
-            <em>Cybersecurity Framework</em>.
-            https://www.nist.gov/cyberframework
-        </li>
+        <li>National Institute of Standards and Technology. (n.d.). <em>Cybersecurity Framework.</em></li>
 
-        <li>
-            World Wide Web Consortium. (2023).
-            <em>Web Content Accessibility Guidelines (WCAG) 2.2</em>.
-            https://www.w3.org/TR/WCAG22/
-        </li>
+        <li>World Wide Web Consortium. (2023). <em>Web Content Accessibility Guidelines (WCAG) 2.2.</em></li>
     </ol>
+
 </section>
 
 <footer>
-    <p>Created for Digital Environments Final Project</p>
+    <p>Digital Environment Final Project | Podcast + System Map Presentation</p>
 </footer>
 
 </body>
